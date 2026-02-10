@@ -40,9 +40,15 @@ netlify deploy --build --prod
 
 ## Co je hotovo
 - Vite + React + TypeScript + Tailwind projekt.
-- Verbalní test lokálně.
+- Lokální verbální test.
 - OSP skóre: `+1 / -0,33 / 0`.
 - Přesčas bez penalizace, ale měřený zvlášť.
+- Formulář `Začít test` obsahuje `Počet modulů` (výchozí 5).
+- Nový test vybírá moduly prioritně podle nejnižšího počtu pokusů, pak podle nejnižšího průměrného skóre (při shodě náhodně).
 - Souhrn výsledků na konci.
 - Tlačítko `Kopírovat souhrn` pro ruční vložení (např. WhatsApp).
-- Poslední souhrn uložen do `localStorage` pod klíčem `osp-last-run`.
+- Poslední souhrn je uložen do `localStorage` pod klíčem `osp-last-run`.
+- Statistiky modulů jsou uloženy v `localStorage` pod klíčem `osp-module-stats-v1`:
+  - počet dokončení modulu (`tries`)
+  - celkové a jednotlivé skóre (`totalScore`, `scores[]`)
+  - čas posledního dokončení (`lastCompletedAt`)

@@ -29,3 +29,12 @@ export type Answer = {
   overtimeSec: number;
   words: number;
 };
+
+export type ModuleStat = {
+  tries: number;
+  totalScore: number;
+  scores: number[];
+  lastCompletedAt: string;
+};
+
+export type ModuleStats = Record<string, ModuleStat>;
