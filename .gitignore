@@ -1,0 +1,7 @@
+# Node / frontend
+app/node_modules/
+app/dist/
+
+# System
+.DS_Store
+Thumbs.db
